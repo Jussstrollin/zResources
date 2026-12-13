@@ -1,0 +1,20 @@
+.{
+    .name = .resources,
+    .version = "0.1.0",
+    .dependencies = .{
+        .raylib_zig = .{
+            .url = "git+https://github.com/raylib-zig/raylib-zig?ref=devel#28bbe30112f605da918db00eff53a75ce1aa9180",
+            .hash = "raylib_zig-6.2.0-KE8RELGmBQDX1v1DqBN57pNxJ-b-MIa1S-M7NXT9Eplr",
+        },
+        .logger = .{
+            .url = "git+https://github.com/Jussstrollin/zLogger?ref=0.1.0#ac8286877d3cd981fdea9b4cb579239f2c3065c4",
+            .hash = "logger-0.1.0-WvDqMI9iAAAevNQ0t8_WAxGHjalgjesU8cFBiu8C3cCa",
+        },
+    },
+    .fingerprint = 0xef66ebae6dd8881e,
+    .minimum_zig_version = "0.17.0",
+    .paths = .{
+        "build.zig",
+        "src/Resources.zig",
+    },
+}

@@ -1,0 +1,5 @@
+A_Latest.log
+zig-out/
+zig-pkg/
+ResourcesMain
+.zig-cache/
